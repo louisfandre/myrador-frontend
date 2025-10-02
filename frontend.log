@@ -1,0 +1,480 @@
+
+> frontend@0.1.0 start
+> react-scripts start
+
+(node:27593) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:27593) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+Starting the development server...
+
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+Compiling...
+ERROR in src/pages/Analysis.tsx
+TS1208: 'Analysis.tsx' cannot be compiled under '--isolatedModules' because it is considered a global script file. Add an import, export, or an empty 'export {}' statement to make it a module.
+
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/App.tsx
+  Line 15:8:  'Analysis' is defined but never used  @typescript-eslint/no-unused-vars
+
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/App.tsx
+  Line 15:8:  'Analysis' is defined but never used  @typescript-eslint/no-unused-vars
+
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/components/Layout/Sidebar.tsx
+  Line 13:3:  'Brain' is defined but never used  @typescript-eslint/no-unused-vars
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/components/Layout/Sidebar.tsx
+  Line 13:3:  'Brain' is defined but never used  @typescript-eslint/no-unused-vars
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in [eslint] 
+src/components/Documents/DocumentUpload.tsx
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 150) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+  Line 86:9:  The 'uploadFiles' function makes the dependencies of useCallback Hook (at line 173) change on every render. To fix this, wrap the definition of 'uploadFiles' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+src/pages/Analysis.tsx
+  Line 9:3:    'CheckCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 10:3:   'AlertCircle' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 11:3:   'Download' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  Line 12:3:   'Trash2' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 13:3:   'Eye' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 23:10:  'Select' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  Line 23:18:  'SelectContent' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:33:  'SelectItem' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  Line 23:45:  'SelectTrigger' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+  Line 23:60:  'SelectValue' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 25:10:  'cn' is defined but never used                                                                                     @typescript-eslint/no-unused-vars
+  Line 72:6:   React Hook useEffect has a missing dependency: 'fetchDocuments'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+webpack compiled with 1 warning
+No issues found.

@@ -1,0 +1,402 @@
+import React, { useState, useEffect } from 'react';
+import { useParams } from 'react-router-dom';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Button } from '../components/ui/button';
+import { Badge } from '../components/ui/badge';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '../components/ui/tabs';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select';
+import { Brain, Plus, Settings, MessageCircle } from 'lucide-react';
+
+// Import des composants
+import AgentAnalysisRequest from '../components/Agents/AgentAnalysisRequest';
+import AgentAnalysisCard from '../components/Agents/AgentAnalysisCard';
+import AgentAnalysisModal from '../components/Agents/AgentAnalysisModal';
+import ConversationModal from '../components/Agents/ConversationModal';
+
+interface AgentAnalysis {
+  id: number;
+  title: string;
+  agent_type: 'market_analyst' | 'valuation_analyst' | 'financial_analyst';
+  content: string;
+  summary?: string;
+  key_insights?: string[];
+  recommendations?: string[];
+  confidence_score?: string;
+  created_at: string;
+  agent_name?: string;
+  conversations?: any[];
+  openai_thread_id?: string;
+}
+
+interface Conversation {
+  id: number;
+  title: string;
+  messages: any[];
+  created_at: string;
+}
+
+const AgentAnalyses: React.FC = () => {
+  const { folderId } = useParams<{ folderId: string }>();
+  const [analyses, setAnalyses] = useState<AgentAnalysis[]>([]);
+  const [filteredAnalyses, setFilteredAnalyses] = useState<AgentAnalysis[]>([]);
+  const [selectedAnalysis, setSelectedAnalysis] = useState<AgentAnalysis | null>(null);
+  const [selectedConversation, setSelectedConversation] = useState<Conversation | null>(null);
+  const [isAnalysisModalOpen, setIsAnalysisModalOpen] = useState(false);
+  const [isConversationModalOpen, setIsConversationModalOpen] = useState(false);
+  const [isRequestModalOpen, setIsRequestModalOpen] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
+  const [agentTypeFilter, setAgentTypeFilter] = useState<string>('all');
+  const [isSettingUp, setIsSettingUp] = useState(false);
+
+  useEffect(() => {
+    if (folderId) {
+      loadAnalyses();
+      checkAgentsSetup();
+    }
+  }, [folderId]);
+
+  useEffect(() => {
+    filterAnalyses();
+  }, [analyses, agentTypeFilter]);
+
+  const checkAgentsSetup = async () => {
+    try {
+      const response = await fetch(`/api/v1/agents/folders/${folderId}/agents`, {
+        headers: {
+          'Authorization': `Bearer ${localStorage.getItem('token')}`
+        }
+      });
+      
+      if (response.ok) {
+        const agents = await response.json();
+        if (agents.length === 0) {
+          // Les agents ne sont pas configurés
+          setIsSettingUp(true);
+        }
+      }
+    } catch (error) {
+      console.error('Erreur lors de la vérification des agents:', error);
+    }
+  };
+
+  const setupAgents = async () => {
+    try {
+      setIsLoading(true);
+      const response = await fetch(`/api/v1/agents/folders/${folderId}/setup`, {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${localStorage.getItem('token')}`
+        }
+      });
+
+      if (response.ok) {
+        alert('Configuration des agents lancée en arrière-plan. Veuillez patienter...');
+        setIsSettingUp(false);
+        // Recharger les analyses après un délai
+        setTimeout(() => {
+          loadAnalyses();
+        }, 5000);
+      } else {
+        throw new Error('Erreur lors de la configuration des agents');
+      }
+    } catch (error) {
+      console.error('Erreur:', error);
+      alert('Erreur lors de la configuration des agents');
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const loadAnalyses = async () => {
+    try {
+      setIsLoading(true);
+      const response = await fetch(`/api/v1/agents/folders/${folderId}/analyses`, {
+        headers: {
+          'Authorization': `Bearer ${localStorage.getItem('token')}`
+        }
+      });
+
+      if (response.ok) {
+        const data = await response.json();
+        setAnalyses(data);
+      } else {
+        throw new Error('Erreur lors du chargement des analyses');
+      }
+    } catch (error) {
+      console.error('Erreur:', error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const filterAnalyses = () => {
+    if (agentTypeFilter === 'all') {
+      setFilteredAnalyses(analyses);
+    } else {
+      setFilteredAnalyses(analyses.filter(analysis => analysis.agent_type === agentTypeFilter));
+    }
+  };
+
+  const handleAnalysisCreated = (analysis: AgentAnalysis) => {
+    setAnalyses(prev => [analysis, ...prev]);
+    setIsRequestModalOpen(false);
+  };
+
+  const handleViewAnalysis = (analysis: AgentAnalysis) => {
+    setSelectedAnalysis(analysis);
+    setIsAnalysisModalOpen(true);
+  };
+
+  const handleChatWithAnalysis = async (analysis: AgentAnalysis) => {
+    try {
+      // Vérifier s'il existe déjà une conversation
+      if (analysis.conversations && analysis.conversations.length > 0) {
+        setSelectedConversation(analysis.conversations[0]);
+      } else {
+        // Créer une nouvelle conversation
+        const response = await fetch(`/api/v1/agents/analyses/${analysis.id}/conversations`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${localStorage.getItem('token')}`
+          },
+          body: JSON.stringify({
+            title: `Discussion - ${analysis.title}`,
+            messages: [],
+            openai_thread_id: analysis.openai_thread_id || '',
+            created_by: 'user@example.com' // TODO: Get from auth context
+          })
+        });
+
+        if (response.ok) {
+          const conversation = await response.json();
+          setSelectedConversation(conversation);
+        } else {
+          throw new Error('Erreur lors de la création de la conversation');
+        }
+      }
+      
+      setSelectedAnalysis(analysis);
+      setIsConversationModalOpen(true);
+    } catch (error) {
+      console.error('Erreur:', error);
+      alert('Erreur lors de l\'ouverture de la conversation');
+    }
+  };
+
+  const handleMessageSent = async (conversationId: number, content: string) => {
+    try {
+      const response = await fetch(`/api/v1/agents/conversations/${conversationId}/messages`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${localStorage.getItem('token')}`
+        },
+        body: JSON.stringify({
+          content,
+          sent_by: 'user@example.com' // TODO: Get from auth context
+        })
+      });
+
+      if (response.ok) {
+        // Recharger les analyses pour mettre à jour les conversations
+        loadAnalyses();
+      } else {
+        throw new Error('Erreur lors de l\'envoi du message');
+      }
+    } catch (error) {
+      console.error('Erreur:', error);
+      throw error;
+    }
+  };
+
+  const getAgentTypeLabel = (type: string) => {
+    switch (type) {
+      case 'market_analyst':
+        return 'Analyse de Marché';
+      case 'valuation_analyst':
+        return 'Valorisation';
+      case 'financial_analyst':
+        return 'Analyse Financière';
+      default:
+        return type;
+    }
+  };
+
+  const getAgentTypeColor = (type: string) => {
+    switch (type) {
+      case 'market_analyst':
+        return 'bg-blue-100 text-blue-800';
+      case 'valuation_analyst':
+        return 'bg-green-100 text-green-800';
+      case 'financial_analyst':
+        return 'bg-purple-100 text-purple-800';
+      default:
+        return 'bg-gray-100 text-gray-800';
+    }
+  };
+
+  if (isSettingUp) {
+    return (
+      <div className="container mx-auto p-6">
+        <Card className="max-w-2xl mx-auto">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Settings className="h-5 w-5" />
+              Configuration des Agents IA
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-4">
+            <p className="text-gray-600">
+              Les agents d'analyse IA ne sont pas encore configurés pour ce dossier. 
+              Cette configuration va créer des agents spécialisés pour l'analyse de marché, 
+              la valorisation et l'analyse financière.
+            </p>
+            <Button onClick={setupAgents} disabled={isLoading} className="w-full">
+              {isLoading ? 'Configuration en cours...' : 'Configurer les Agents'}
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
+    );
+  }
+
+  return (
+    <div className="container mx-auto p-6">
+      <div className="flex items-center justify-between mb-6">
+        <div>
+          <h1 className="text-2xl font-bold">Analyses IA</h1>
+          <p className="text-gray-600">Analyses générées par les agents IA spécialisés</p>
+        </div>
+        <Button onClick={() => setIsRequestModalOpen(true)} className="flex items-center gap-2">
+          <Plus className="h-4 w-4" />
+          Nouvelle Analyse
+        </Button>
+      </div>
+
+      <Tabs defaultValue="analyses" className="space-y-6">
+        <TabsList>
+          <TabsTrigger value="analyses">Analyses</TabsTrigger>
+          <TabsTrigger value="request">Nouvelle Analyse</TabsTrigger>
+        </TabsList>
+
+        <TabsContent value="analyses" className="space-y-6">
+          {/* Filtres */}
+          <div className="flex items-center gap-4">
+            <Select value={agentTypeFilter} onValueChange={setAgentTypeFilter}>
+              <SelectTrigger className="w-48">
+                <SelectValue placeholder="Filtrer par type" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="all">Tous les types</SelectItem>
+                <SelectItem value="market_analyst">Analyse de Marché</SelectItem>
+                <SelectItem value="valuation_analyst">Valorisation</SelectItem>
+                <SelectItem value="financial_analyst">Analyse Financière</SelectItem>
+              </SelectContent>
+            </Select>
+            
+            <div className="flex items-center gap-2">
+              <Badge variant="outline">
+                {filteredAnalyses.length} analyse{filteredAnalyses.length > 1 ? 's' : ''}
+              </Badge>
+            </div>
+          </div>
+
+          {/* Liste des analyses */}
+          {isLoading ? (
+            <div className="flex justify-center py-8">
+              <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-500"></div>
+            </div>
+          ) : filteredAnalyses.length === 0 ? (
+            <Card>
+              <CardContent className="text-center py-8">
+                <Brain className="h-12 w-12 mx-auto text-gray-400 mb-4" />
+                <h3 className="text-lg font-semibold text-gray-600 mb-2">
+                  Aucune analyse trouvée
+                </h3>
+                <p className="text-gray-500 mb-4">
+                  Créez votre première analyse IA pour commencer
+                </p>
+                <Button onClick={() => setIsRequestModalOpen(true)}>
+                  Créer une analyse
+                </Button>
+              </CardContent>
+            </Card>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {filteredAnalyses.map((analysis) => (
+                <AgentAnalysisCard
+                  key={analysis.id}
+                  analysis={analysis}
+                  onView={handleViewAnalysis}
+                  onChat={handleChatWithAnalysis}
+                />
+              ))}
+            </div>
+          )}
+        </TabsContent>
+
+        <TabsContent value="request">
+          <AgentAnalysisRequest
+            folderId={parseInt(folderId!)}
+            onAnalysisCreated={handleAnalysisCreated}
+            isLoading={isLoading}
+          />
+        </TabsContent>
+      </Tabs>
+
+      {/* Modals */}
+      {selectedAnalysis && (
+        <AgentAnalysisModal
+          analysis={selectedAnalysis}
+          isOpen={isAnalysisModalOpen}
+          onClose={() => {
+            setIsAnalysisModalOpen(false);
+            setSelectedAnalysis(null);
+          }}
+          onChat={handleChatWithAnalysis}
+        />
+      )}
+
+      {selectedAnalysis && selectedConversation && (
+        <ConversationModal
+          analysis={selectedAnalysis}
+          conversation={selectedConversation}
+          isOpen={isConversationModalOpen}
+          onClose={() => {
+            setIsConversationModalOpen(false);
+            setSelectedAnalysis(null);
+            setSelectedConversation(null);
+          }}
+          onMessageSent={handleMessageSent}
+        />
+      )}
+
+      {/* Request Modal */}
+      {isRequestModalOpen && (
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div className="p-6">
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="text-xl font-semibold">Nouvelle Analyse IA</h2>
+                <Button
+                  variant="ghost"
+                  onClick={() => setIsRequestModalOpen(false)}
+                >
+                  ×
+                </Button>
+              </div>
+              <AgentAnalysisRequest
+                folderId={parseInt(folderId!)}
+                onAnalysisCreated={handleAnalysisCreated}
+                isLoading={isLoading}
+              />
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default AgentAnalyses;
